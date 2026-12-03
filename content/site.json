@@ -1,0 +1,58 @@
+{
+  "site_url": "https://attuned.ie",
+  "site_name": "Attuned Intelligence",
+  "tagline": "Tuning Human and Machine Intelligence",
+  "default_description": "Tuning Human and Machine Intelligence, so that we can extend our minds, and push the boundaries of human creativity.",
+  "og_image": "assets/img/og-image-1200x630.png",
+  "nav": [
+    {"key": "services", "label": "Services", "path": "/services/"},
+    {"key": "blog", "label": "Blog", "path": "/blog/"},
+    {"key": "about", "label": "About", "path": "/about/"},
+    {"key": "contact", "label": "Contact", "path": "/contact/"}
+  ],
+  "pages": [
+    {
+      "path": "/",
+      "source": "pages/home.html",
+      "title": "Attuned Intelligence – Tuning Human and Machine Intelligence",
+      "description": "Tuning Human and Machine Intelligence, so that we can extend our minds, and push the boundaries of human creativity.",
+      "nav": null
+    },
+    {
+      "path": "/services/",
+      "source": "pages/services.html",
+      "title": "Services – Attuned Intelligence",
+      "description": "AI talks and workshops, responsible vibe coding for founders, tech and AI audits, consulting, fractional CTO work, website builds and contract development.",
+      "nav": "services"
+    },
+    {
+      "path": "/about/",
+      "source": "pages/about.html",
+      "title": "About Me – Attuned Intelligence",
+      "description": "Rob Brown is an engineer, data scientist and AI educator, CTO and co-founder of Evident, and founder of Attuned Intelligence.",
+      "nav": "about"
+    },
+    {
+      "path": "/contact/",
+      "source": "pages/contact.html",
+      "title": "Contact – Attuned Intelligence",
+      "description": "Get in touch with Rob Brown at Attuned Intelligence about talks, workshops, consulting or a build.",
+      "nav": "contact"
+    },
+    {
+      "path": "/404.html",
+      "source": "pages/404.html",
+      "title": "Page not found – Attuned Intelligence",
+      "description": "",
+      "nav": null,
+      "absolute_links": true,
+      "noindex": true
+    }
+  ],
+  "blog": {
+    "path": "/blog/",
+    "title": "Blog – Attuned Intelligence",
+    "heading": "Blog",
+    "description": "Rob Brown’s thoughts on emerging trends in AI, be they technical, philosophical or political."
+  }
+}

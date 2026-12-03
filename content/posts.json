@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "midlands-today",
+    "title": "Conversation on Midlands Today",
+    "date": "2026-01-28",
+    "image": null,
+    "description": "It was an absolute pleasure to speak to Will Faulkner on Midlands Today about a recent article from RTÉ on people’s fears about AI in the coming…"
+  },
+  {
+    "slug": "messages-from-the-medium-mcluhan-in-the-ai-age",
+    "title": "Messages from the Medium, McLuhan in the AI Age",
+    "date": "2025-12-16",
+    "image": "wp-content/uploads/2025/12/Marshal-McLuhan-724x724-1.webp",
+    "description": "“The Medium Is the Message” Perhaps the only thing anyone’s liable to have heard about Marshall McLuhan (if you’ve heard of him at all). The paradoxical…",
+    "image_w": 724,
+    "image_h": 724,
+    "image_fit": "natural",
+    "image_alt": "Marshall McLuhan"
+  },
+  {
+    "slug": "foucault-platforms-power-panopticon",
+    "title": "Foucault: Platforms, Power & Panopticon",
+    "date": "2025-11-06",
+    "image": null,
+    "description": "Everywhere we go, we leave a trail. Every click, swipe, purchase, pause, or search contributes to the invisible architecture that underpins our lives.…"
+  },
+  {
+    "slug": "why-ai-forces-us-to-confront-postmodernism",
+    "title": "Why AI Forces Us to Confront Postmodernism",
+    "date": "2025-10-30",
+    "image": null,
+    "description": "What do we all agree upon? Which principles, political beliefs, interpretations of history are beyond question in the public sphere anymore? Is that list…"
+  },
+  {
+    "slug": "is-there-an-ai-bubble-yes",
+    "title": "Is There an AI Bubble? (Yes)",
+    "date": "2025-10-21",
+    "image": "wp-content/uploads/2025/10/2d5d9782-42ab-4bad-9bfc-b7c092115b76_922x614.webp",
+    "description": "The Question on Everyone’s Mind: Is There a Bubble? It’s the question hanging over every panel, every Slack thread, every casual conversation about AI:…",
+    "image_w": 922,
+    "image_h": 614,
+    "image_fit": "cover",
+    "image_alt": ""
+  },
+  {
+    "slug": "thinking-out-loud",
+    "title": "Thinking Out Loud",
+    "date": "2025-09-30",
+    "image": "wp-content/uploads/2025/09/clear-1536x1229.png",
+    "description": "For as long as we’ve been building tools, we’ve understood them as ways of extending ourselves. The hammer doesn’t diminish the carpenter; it multiplies…",
+    "image_w": 1536,
+    "image_h": 1229,
+    "image_fit": "contain",
+    "image_alt": "Two speech bubbles with arrows passing between them"
+  }
+]
